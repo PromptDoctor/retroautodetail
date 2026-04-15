@@ -1,0 +1,78 @@
+{
+  "name": "Retro Auto Detail STL",
+  "overview": "Retro Auto Detail STL is a professional automotive detailing company based in Florissant, Missouri, specializing in high-quality interior and exterior restoration. They offer a wide range of services including ceramic coatings, paint correction, mobile detailing, and specialized care for boats and RVs.",
+  "websiteUrl": "https://retroautodetailstl.com/",
+  "brandValues": ["Passion", "Community Commitment", "Quality Craftsmanship", "Accessibility"],
+  "visualAesthetics": ["retro-modern", "industrial", "urban", "gritty", "polished"],
+  "toneOfVoice": ["Professional", "Passionate", "Authentic", "Neighborly"],
+  "fonts": ["roboto condensed", "open sans"],
+  "campaigns": [{
+    "creatives": [{
+      "title": "Precision in Every Polish",
+      "versions": [{
+        "fileName": "resource_9jyMTc2Nu6gcnnyESZX4j-.png"
+      }]
+    }, {
+      "title": "A Mirror-Like Finish",
+      "versions": [{
+        "fileName": "resource_8nzBaZryP_F3EHX_BWw4GY.png"
+      }]
+    }, {
+      "title": "Built for the Drive",
+      "versions": [{
+        "fileName": "resource_8Br-nZtHMWGeKZm2TGwOPd.png"
+      }]
+    }, {
+      "title": "Respecting the Heritage",
+      "versions": [{
+        "fileName": "resource_94br0hhf3sNd3UOTLlE47j.png"
+      }]
+    }]
+  }, {
+    "creatives": [{
+      "title": "Is Winter Still Clinging to Your Car?",
+      "versions": [{
+        "fileName": "resource_bQdOjYqblgu7qOhgYwvk94.png"
+      }]
+    }, {
+      "title": "The Hidden Cost of Road Salt",
+      "versions": [{
+        "fileName": "resource_bfAwN8Ji69c59KVMZHl_hh.png"
+      }]
+    }, {
+      "title": "Eliminate Corrosive Buildup",
+      "versions": [{
+        "fileName": "resource_9oMWcr778PBeIHE-n99ONR.png"
+      }]
+    }, {
+      "title": "Spring Ready. Value Restored.",
+      "versions": [{
+        "fileName": "resource_9_xFRN0Cy6HdBEVaOe4O77.png"
+      }]
+    }]
+  }, {
+    "creatives": [{
+      "title": "Shed the Winter Salt.",
+      "versions": [{
+        "fileName": "resource_8BQmHYNmxl_fxBnPNVYOQZ.png"
+      }]
+    }, {
+      "title": "Shed the Winter Salt."
+    }, {
+      "title": "Salt Never Stops Working.",
+      "versions": [{
+        "fileName": "resource_aiX_KuSGPX94-_s4_RZ4YU.png"
+      }]
+    }, {
+      "title": "Deep Clean, Full Protection.",
+      "versions": [{
+        "fileName": "resource_aVaW_2K9Ib55iMFJDn94-_.png"
+      }]
+    }, {
+      "title": "Save Your Resale Value.",
+      "versions": [{
+        "fileName": "resource_bAn-szgW_ejap6Zai8nkDP.png"
+      }]
+    }]
+  }]
+}
